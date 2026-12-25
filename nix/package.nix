@@ -28,8 +28,8 @@
 }:
 
 let
-  version = "0.12.2";
-  hash = "sha256-aNFaGk67H/J+IaTG6X7wFZ/SsBRKxB7P9mXPpc9wLBI=";
+  version = "0.13.0";
+  hash = "sha256-9S6CMI2X5/SsRRdfTc7LLn6aJtYaKgLYNy646Oy6pzk=";
 in
 stdenv.mkDerivation {
   pname = "mathutils-studio";
