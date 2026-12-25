@@ -4,7 +4,7 @@
 # runtime de Java, recortado con jlink). pkgver y la suma las actualiza el flujo de GitHub Actions al publicar una
 # release; también sirve para el AUR.
 pkgname=mathutils-studio
-pkgver=0.12.2
+pkgver=0.13.0
 pkgrel=1
 pkgdesc='Calculadora y solucionadores matemáticos paso a paso (derivadas, límites, integrales, matrices, estadística...)'
 arch=('x86_64')
@@ -16,7 +16,7 @@ depends=('gtk3' 'alsa-lib' 'libxtst' 'libxxf86vm' 'libxrender' 'libxi' 'libxext'
 options=('!strip' '!debug')
 source=("$pkgname-$pkgver.tar.gz::$url/releases/download/v$pkgver/MathUtilsStudio-$pkgver-linux-x86_64.tar.gz"
         "LICENSE")
-sha256sums=('68d15a1a4ebb1ff27e21a4c6e97ef0159fd2b0144ac41ecff665cfa5cf702c12'
+sha256sums=('f52e82308d97e7f4ac45175f4dcecb2e7e9a26d61a2a02d8372eb8e8ecbaa739'
             '78259db52a9843be88ac6312fe91fc805b2fb6eacdca71779472953ace2a36e5')
 
 package() {
